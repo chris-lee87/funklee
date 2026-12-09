@@ -19,6 +19,7 @@
 
   <section class="hero">
     <div>
+      <a class="new" href="#komplikation">Neu: Funklee aufs Zifferblatt →</a>
       <h2>Drücken. Sprechen. Loslassen.</h2>
       <p>Deine Sprachnachricht landet direkt auf der Uhr deines Gegenübers – mit Mitteilung und Namen. Gekoppelt wird per 6-stelligem Code, Nachrichten verschwinden nach 3 Tagen von selbst.</p>
       <a class="badge" href="https://apps.apple.com/de/app/funklee-walkie-talkie/id6828184144">Für Apple Watch · Im App Store laden →</a>
@@ -35,6 +36,7 @@
               <img src="screens/2-nachrichten.png" alt="Liste der Sprachnachrichten">
               <img src="screens/3-kontakte.png" alt="Kontaktliste mit neuen Nachrichten">
               <img src="screens/4-koppeln.png" alt="Koppeln per 6-stelligem Code">
+              <img src="screens/5-komplikation.png" alt="Funklee als Komplikation auf dem Zifferblatt">
             </div>
           </div>
           <div class="crown"></div>
@@ -45,6 +47,12 @@
       <div class="dots" role="tablist"></div>
       <div class="caption" aria-live="polite"></div>
     </div>
+  </section>
+
+  <section class="card highlight" id="komplikation">
+    <span class="tag">Neu</span>
+    <h2>Funklee direkt auf dem Zifferblatt</h2>
+    <p>Ein Tipp auf die Komplikation – und du funkst los. Zifferblatt gedrückt halten, <em>Bearbeiten</em> tippen und unter <em>Komplikationen</em> Funklee wählen.</p>
   </section>
 
   <section class="features">
@@ -63,7 +71,7 @@
   const images = [...document.querySelectorAll('.screen img')];
   const dots = document.querySelector('.dots');
   const caption = document.querySelector('.caption');
-  const captions = ['Halten zum Sprechen', 'Nachrichten abspielen', 'Neue Nachrichten auf einen Blick', 'Koppeln per Code'];
+  const captions = ['Halten zum Sprechen', 'Nachrichten abspielen', 'Neue Nachrichten auf einen Blick', 'Koppeln per Code', 'Neu: direkt vom Zifferblatt'];
   let current = 0;
   let timer;
 

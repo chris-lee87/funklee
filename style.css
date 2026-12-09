@@ -76,3 +76,10 @@ a.badge:hover { opacity: .85; }
 .features strong { display: block; }
 .features .card p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) { .screen img { transition: none; } }
+
+.new { display: inline-block; margin-bottom: 10px; padding: 4px 12px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 20%, transparent); color: inherit; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.new:hover { opacity: .8; }
+.highlight { margin-bottom: 16px; border-color: var(--accent); }
+.highlight h2 { margin: 6px 0; }
+.highlight p { margin: 0; }
+.tag { display: inline-block; background: var(--accent); color: #1c1c1c; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; }
